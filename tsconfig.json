@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "ES2020",                 // Modern JS target
+    "module": "commonjs",               // Use CommonJS for Node.js
+    "lib": ["ES2020"],                  // Standard library
+    "outDir": "./dist",                 // Compiled JS goes to dist/
+    "rootDir": "./src",                 // Treat src/ as the root of TS files
+
+    /* Strict Type-Checking Options */
+    "strict": true,
+
+    /* Module Resolution Options */
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    // "baseUrl": "./",                    // Base for non-relative imports
+    // "paths": {
+    //   "@/*": ["src/*"]                  // Optional: alias "@" -> src/*
+    // },
+
+    /* Interop & Misc */
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+
+  "include": ["src/**/*", "generated"]
+}
